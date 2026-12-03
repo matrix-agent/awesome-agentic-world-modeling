@@ -629,6 +629,7 @@ Methods learning local one-step operators: state inference, forward dynamics, ob
 + [**Large Emotional World Model**](https://arxiv.org/abs/2512.24149) (arXiv, 2025)
 + [**Learning Implicit Causal World Models from Multi-Agent Demonstrations**](https://arxiv.org/abs/2607.26336) (arXiv, 2026)
 + [**LSRE: Latent Semantic Rule Encoding for Real-Time Semantic Risk Detection in Autonomous Driving**](https://arxiv.org/abs/2512.24712) (arXiv, 2025)
++ [**MABL: Bi-Level Latent-Variable World Model for Sample-Efficient Multi-Agent Reinforcement Learning**](https://arxiv.org/abs/2304.06011) (AAMAS, 2024) [![Stars](https://img.shields.io/github/stars/aravindvenu7/MABL?style=flat&logo=github&color=181717)](https://github.com/aravindvenu7/MABL)
 + [**Machine theory of mind**](https://arxiv.org/abs/1802.07740) (ICML, 2018)
 + [**Neural Sabermetrics with World Model: Play-by-play Predictive Modeling with Large Language Model**](https://arxiv.org/abs/2602.07030) (arXiv, 2026)
 + [**Puzzle it Out: Local-to-Global World Model for Offline Multi-Agent Reinforcement Learning**](https://arxiv.org/abs/2601.07463) (Proceedings of the 25th International Conference on Autonomous Agents and Multiagent Systems, 2026)
