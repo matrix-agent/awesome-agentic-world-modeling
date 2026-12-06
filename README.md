@@ -509,6 +509,7 @@ Methods learning local one-step operators: state inference, forward dynamics, ob
 
 ### Digital World
 
++ [**Look Back: Reinforcement Learning with Counterfactual World Models**](https://arxiv.org/abs/2611.29259) (arXiv, 2026) [![Stars](https://img.shields.io/github/stars/ToghrulAbbasov19/look-back?style=flat&logo=github&color=181717)](https://github.com/ToghrulAbbasov19/look-back)
 + [**Right Screen, Wrong Transition: World Models as Verifiers for GUI Agents**](https://arxiv.org/abs/2610.11942) (arXiv, 2026)
 + [**A Causal World Model Underlying Next Token Prediction: Exploring GPT in a Controlled Environment**](https://arxiv.org/abs/2412.07446) (ICML, 2024)
 + [**A Generalist Agent**](https://arxiv.org/abs/2205.06175) (Trans. Mach. Learn. Res., 2022)
